@@ -1,5 +1,7 @@
 export * from './error.js'
 export * from './struct.js'
+export * from './activity-config.js'
+export * from './activity-dataset.js'
 export * from './structs/coercions.js'
 export * from './structs/refinements.js'
 export * from './structs/types.js'

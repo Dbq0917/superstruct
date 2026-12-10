@@ -1,0 +1,38 @@
+[
+  {
+    "id": "DEMO-001",
+    "title": "千分位力度与时分时间",
+    "startTime": "2026-12-12 08:30",
+    "strength": "1,200"
+  },
+  {
+    "id": "DEMO-002",
+    "title": "ISO 时间与小数千分位",
+    "startTime": "2026-12-12T09:00:00+08:00",
+    "strength": "12,000.50"
+  },
+  {
+    "id": "DEMO-003",
+    "title": "斜杠日期与数字力度",
+    "startTime": "2026/12/12 10:15",
+    "strength": 1200
+  },
+  {
+    "id": "DEMO-004",
+    "title": "月份越界",
+    "startTime": "2026-13-01 08:30",
+    "strength": "1,200"
+  },
+  {
+    "id": "DEMO-005",
+    "title": "千分位分组错误",
+    "startTime": "2026-12-12 08:30",
+    "strength": "1,23"
+  },
+  {
+    "id": "DEMO-006",
+    "title": "两个必填格都空",
+    "startTime": "",
+    "strength": ""
+  }
+]

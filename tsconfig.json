@@ -11,6 +11,7 @@
     "outDir": "./dist",
     "sourceMap": true,
     "strict": true,
+    "types": ["node"],
     "suppressImplicitAnyIndexErrors": true,
     "target": "es2020"
   }

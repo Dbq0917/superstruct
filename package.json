@@ -48,6 +48,9 @@
     "test": "npm run build && npm run test:types && npm run test:vitest",
     "test:types": "tsc --noEmit && tsc --project ./test/tsconfig.json --noEmit",
     "test:vitest": "vitest run",
+    "test:activity": "vitest run test/activity-config.test.ts",
+    "bench:activity": "npm run build && node task/activity/cli.mjs parity --demo --out artifacts/activity-parity.json",
+    "activity:verify": "npm run test:activity && npm run bench:activity",
     "test:watch": "vitest",
     "watch": "npm run build -- --watch"
   },
